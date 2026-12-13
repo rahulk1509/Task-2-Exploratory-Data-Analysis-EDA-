@@ -1,3 +1,4 @@
+
 # Task 2: Exploratory Data Analysis (EDA)
 
 ## Objective
@@ -39,3 +40,7 @@ Titanic Dataset containing passenger information such as age, gender, passenger 
 ## Conclusion
 
 EDA helped identify important patterns, missing values, outliers and relationships within the Titanic dataset. These findings provide a foundation for further data preprocessing and machine learning.
+=======
+# Task-2-Exploratory-Data-Analysis-EDA-
+he objective of this project is to understand the Titanic dataset using descriptive statistics and data visualizations.
+
